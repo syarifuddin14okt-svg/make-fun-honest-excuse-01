@@ -2,11 +2,11 @@
 
 # The Honest Excuse
 
-> Sorry I missed the deadline — I spent Tuesday making the spreadsheet look finished, Wednesday believing it, and Thursday discovering the one tab I had been avoiding was the actual job.
+> Sorry I missed Friday's deadline: Tuesday I made the spreadsheet look finished, Wednesday I believed it, and Thursday I finally opened the tab I'd been avoiding — that was the actual job.
 
 ## Why it works
 
-A recognisable working week in three beats: making a spreadsheet look finished, believing your own formatting, then meeting the tab you avoided. Revision note: the draft is being tightened so the confession escalates faster and the punchline lands harder at the end.
+Honest a shade past safe, but self-deprecating rather than a complaint: a recognisable working week in three beats — Tuesday making the spreadsheet look finished, Wednesday believing your own formatting, Thursday finally opening the avoided tab — so "that was the actual job" lands as the punchline. Revision note: the first draft explained the discovery in a long trailing clause; I rebuilt it as three parallel day-beats, then added Friday's deadline and "finally" and cut "turns out" so the confession escalates faster and snaps shut on the last five words.
 
 ## Run
 

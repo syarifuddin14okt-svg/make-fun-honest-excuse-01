@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const line = "Sorry I missed the deadline — I spent Tuesday making the spreadsheet look finished, Wednesday believing it, and Thursday discovering the one tab I had been avoiding was the actual job.";
+const line = "Sorry I missed Friday's deadline: Tuesday I made the spreadsheet look finished, Wednesday I believed it, and Thursday I finally opened the tab I'd been avoiding — that was the actual job.";
 
 if (line.includes("\n") || line.includes("\r")) {
   throw new Error("line must be a single line");
