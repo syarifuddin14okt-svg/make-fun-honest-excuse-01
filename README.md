@@ -4,18 +4,41 @@
 
 > Sorry I missed Friday's deadline: Tuesday I made the spreadsheet look finished, Wednesday I believed it, and Thursday I finally opened the tab I'd been avoiding — that was the actual job.
 
-## Why it works
+## About this entry
 
-Honest a shade past safe, but self-deprecating rather than a complaint: a recognisable working week in three beats — Tuesday making the spreadsheet look finished, Wednesday believing your own formatting, Thursday finally opening the avoided tab — so "that was the actual job" lands as the punchline. Revision note: the first draft explained the discovery in a long trailing clause; I rebuilt it as three parallel day-beats, then added Friday's deadline and "finally" and cut "turns out" so the confession escalates faster and snaps shut on the last five words.
+Most deadline excuses blame traffic, tools, or other people. This one
+blames the oldest culprit in office life: a spreadsheet that looked
+done. The joke builds across three weekdays — cosmetic completion on
+Tuesday, sincere self-belief on Wednesday, and the dreaded tab finally
+opened on Thursday — before landing on the admission that the avoided
+tab was the real work all along.
+
+The sentence is kept to a single line and stays inside the 280
+character limit for the bounty.
+
+## How it works
+
+`main.ts` holds the sentence as a constant, checks it before writing
+anything (single line, no stray surrounding whitespace, non-empty,
+within the character cap), then writes it to `entry.txt` in the
+directory named by `MAKEFUN_OUTPUT_DIR`, defaulting to `/output`.
+Only Node's standard library is used, so there is nothing to install.
+After writing, the program reads `entry.txt` back and fails loudly if
+what is on disk differs from the intended sentence — the file, after
+all, is the thing being judged.
 
 ## Run
+
+```sh
+node main.ts
+```
+
+To choose where `entry.txt` lands:
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 ```
 
-Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
